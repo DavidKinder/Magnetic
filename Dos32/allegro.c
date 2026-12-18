@@ -7,7 +7,7 @@
 *            Stefan Meier <Stefan.Meier@if-legends.org> and
 *            Paul David Doherty <pdd@if-legends.org>
 *
-* Copyright (C) 1997-2008  Niclas Karlsson
+* Copyright (C) 1997-2023  Niclas Karlsson
 *
 * This program is free software; you can redistribute it and/or modify
 * it under the terms of the GNU General Public License as published by
@@ -24,7 +24,7 @@
 * Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111, USA.
 *
 *
-* Magnetic v2.3, 32 bit DOS Allegro version.
+* Magnetic v2.3.1, 32 bit DOS Allegro version.
 *
 * Allegro 32 bit DOS DJGPP interface by David Kinder, based in
 * part on Stefan Jokisch's 16 bit DOS interface.
@@ -289,8 +289,8 @@ void process_args(int argc, char** argv)
   if (got_story == 0)
   {
     puts(
-      "Magnetic v2.3, an interpreter for Magnetic Scrolls games.\n"
-      "Copyright (C) Niclas Karlsson 1997-2008.\n"
+      "Magnetic v2.3.1, an interpreter for Magnetic Scrolls games.\n"
+      "Copyright (C) Niclas Karlsson 1997-2023.\n"
       "Written by Niclas Karlsson, David Kinder, Stefan Meier and Paul David Doherty.\n\n"
       "Syntax: magnetic [options] story-file [graphics-file] [hint-file]\n\n"
       "        -d #     display mode: 1 is 640x400, 2 is 640x480, 3 is 800x600\n"
@@ -1161,8 +1161,8 @@ void hotkey_help(void)
 void hotkey_info(void)
 {
   screen_string("\nHot key -- Copyright and License Information\n");
-  screen_string("\nMagnetic v2.3, an interpreter for Magnetic Scrolls games.\n");
-  screen_string("Copyright (C) 1997-2008 Niclas Karlsson.\n\n");
+  screen_string("\nMagnetic v2.3.1, an interpreter for Magnetic Scrolls games.\n");
+  screen_string("Copyright (C) 1997-2023 Niclas Karlsson.\n\n");
 
   screen_string("Magnetic is released under the terms of the GNU General Public License.\n");
   screen_string("See the file COPYING that is included with this program for details.\n\n");

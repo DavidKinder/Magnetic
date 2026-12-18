@@ -1,12 +1,16 @@
 # Makefile for DOS Magnetic, Borland C 4.5
 
+LIBPNGDIR = c:/libs/libpng
+ZLIBDIR = c:/libs/zlib
+
 CC = bcc +bcc.cfg
-LINK = tlink -x -L\dosapps\bc45\lib
+LINK = tlink -x -Lc:\bc45\lib
 
 all : magnetic.exe title.exe xtract64.exe xtractpc.exe xtractmw.exe gfxlink.exe gfxlink2.exe
 
 clean :
-  del *.exe *.obj
+  del *.obj
+  del *.exe
 
 tidy :
   del *.obj
@@ -34,38 +38,38 @@ mathl.lib+
 cl.lib
 |
 
-png.obj : \programs\librar~1\libpng\png.c
+png.obj : $(LIBPNGDIR)\png.c
   $(CC) -c -DPNG_NO_SNPRINTF -o$@ $?
-pngget.obj : \programs\librar~1\libpng\pngget.c
+pngget.obj : $(LIBPNGDIR)\pngget.c
   $(CC) -c -DPNG_NO_SNPRINTF -o$@ $?
-pngerror.obj : \programs\librar~1\libpng\pngerror.c
+pngerror.obj : $(LIBPNGDIR)\pngerror.c
   $(CC) -c -DPNG_NO_SNPRINTF -o$@ $?
-pngmem.obj : \programs\librar~1\libpng\pngmem.c
+pngmem.obj : $(LIBPNGDIR)\pngmem.c
   $(CC) -c -DPNG_NO_SNPRINTF -o$@ $?
-pngrio.obj : \programs\librar~1\libpng\pngrio.c
+pngrio.obj : $(LIBPNGDIR)\pngrio.c
   $(CC) -c -DPNG_NO_SNPRINTF -o$@ $?
-pngrutil.obj : \programs\librar~1\libpng\pngrutil.c
+pngrutil.obj : $(LIBPNGDIR)\pngrutil.c
   $(CC) -c -DPNG_NO_SNPRINTF -o$@ $?
-pngread.obj : \programs\librar~1\libpng\pngread.c
+pngread.obj : $(LIBPNGDIR)\pngread.c
   $(CC) -c -DPNG_NO_SNPRINTF -o$@ $?
-pngrtran.obj : \programs\librar~1\libpng\pngrtran.c
+pngrtran.obj : $(LIBPNGDIR)\pngrtran.c
   $(CC) -c -DPNG_NO_SNPRINTF -o$@ $?
-pngset.obj : \programs\librar~1\libpng\pngset.c
+pngset.obj : $(LIBPNGDIR)\pngset.c
   $(CC) -c -DPNG_NO_SNPRINTF -o$@ $?
-pngtrans.obj : \programs\librar~1\libpng\pngtrans.c
+pngtrans.obj : $(LIBPNGDIR)\pngtrans.c
   $(CC) -c -DPNG_NO_SNPRINTF -o$@ $?
 
-adler32.obj : \programs\librar~1\zlib\adler32.c
+adler32.obj : $(ZLIBDIR)\adler32.c
   $(CC) -c -o$@ $?
-crc32.obj : \programs\librar~1\zlib\crc32.c
+crc32.obj : $(ZLIBDIR)\crc32.c
   $(CC) -c -o$@ $?
-inffast.obj : \programs\librar~1\zlib\inffast.c
+inffast.obj : $(ZLIBDIR)\inffast.c
   $(CC) -c -o$@ $?
-inflate.obj : \programs\librar~1\zlib\inflate.c
+inflate.obj : $(ZLIBDIR)\inflate.c
   $(CC) -c -o$@ $?
-inftrees.obj : \programs\librar~1\zlib\inftrees.c
+inftrees.obj : $(ZLIBDIR)\inftrees.c
   $(CC) -c -o$@ $?
-zutil.obj : \programs\librar~1\zlib\zutil.c
+zutil.obj : $(ZLIBDIR)\zutil.c
   $(CC) -c -o$@ $?
 
 # Story file extractors

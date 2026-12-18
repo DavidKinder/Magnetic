@@ -1,7 +1,7 @@
 # makefile for Magnetic
 
-LIBPNGDIR = ../../../Libraries/libpng
-ZLIBDIR = ../../../Libraries/zlib
+LIBPNGDIR = c:/libs/libpng
+ZLIBDIR = c:/libs/zlib
 
 CC = gcc
 CFLAGS = -O3 -ffast-math -I../generic -I$(LIBPNGDIR) -I$(ZLIBDIR) -DPNG_NO_SNPRINTF

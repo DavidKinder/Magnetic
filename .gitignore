@@ -1,6 +1,7 @@
 *.chm
 *.user
 *.aps
+*.exe
 .vs/
 Win/Debug/
 Win/DebugLog/

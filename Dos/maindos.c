@@ -7,7 +7,7 @@
 *            Stefan Meier <Stefan.Meier@if-legends.org> and
 *            Paul David Doherty <pdd@if-legends.org>
 *
-* Copyright (C) 1997-2008  Niclas Karlsson
+* Copyright (C) 1997-2023  Niclas Karlsson
 *
 * This program is free software; you can redistribute it and/or modify
 * it under the terms of the GNU General Public License as published by
@@ -24,7 +24,7 @@
 * Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111, USA.
 *
 *
-* Magnetic v2.3, 16 bit DOS version, for Borland C 4.5.
+* Magnetic v2.3.1, 16 bit DOS version, for Borland C 4.5.
 *
 * DOS interface for Magnetic Scrolls interpreter by Stefan Jokisch,
 * updated for Magnetic 2 by David Kinder.
@@ -247,9 +247,9 @@ static struct {
 static bool overwrite = FALSE;
 
 #define INFORMATION "\
-Magnetic v2.3, an interpreter for Magnetic Scrolls games. Copyright (C) Niclas\n\
-Karlsson 1997-2008. Written by Niclas Karlsson, David Kinder, Stefan Meier,\n\
-Paul David Doherty and Stefan Jokisch.\n\
+Magnetic v2.3.1, an interpreter for Magnetic Scrolls games.\n\
+Copyright (C) Niclas Karlsson 1997-2023. Written by Niclas Karlsson,\n\
+David Kinder, Stefan Meier, Paul David Doherty and Stefan Jokisch.\n\
 \n\
 Syntax: magnetic [options] story-file\n\
 \n\
@@ -1908,8 +1908,8 @@ static void hot_key_info (void) {
 
 	print_string ("\nHot key -- Copyright and License Information\n");
 
-	print_string ("\nMagnetic v2.3, an interpreter for Magnetic Scrolls games.\n");
-	print_string ("Copyright (C) 1997-2008 Niclas Karlsson.\n\n");
+	print_string ("\nMagnetic v2.3.1, an interpreter for Magnetic Scrolls games.\n");
+	print_string ("Copyright (C) 1997-2023 Niclas Karlsson.\n\n");
 
 	print_string ("Magnetic is released under the terms of the GNU General Public License.\n");
 	print_string ("See the file COPYING that is included with this program for details.\n\n");
